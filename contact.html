@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== Navigation Bar ========== -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">&#128218; <span>Library</span> Management System</a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>Contact Us</h1>
+        <p>Get in touch with the library team</p>
+    </div>
+
+    <!-- ========== Contact Content ========== -->
+    <div class="container">
+
+        <div class="contact-wrapper">
+
+            <!-- Contact Form -->
+            <div class="contact-form-box">
+                <h2>Send a Message</h2>
+
+                <form id="contactForm">
+                    <!-- Name -->
+                    <div class="form-group">
+                        <label for="contactName">Your Name *</label>
+                        <input
+                            type="text"
+                            id="contactName"
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="contactEmail">Email Address *</label>
+                        <input
+                            type="email"
+                            id="contactEmail"
+                            placeholder="Enter your email address"
+                            required
+                        >
+                    </div>
+
+                    <!-- Subject -->
+                    <div class="form-group">
+                        <label for="contactSubject">Subject</label>
+                        <input
+                            type="text"
+                            id="contactSubject"
+                            placeholder="What is this about?"
+                        >
+                    </div>
+
+                    <!-- Query Type -->
+                    <div class="form-group">
+                        <label for="queryType">Query Type</label>
+                        <select id="queryType">
+                            <option value="">-- Select --</option>
+                            <option value="book">Book Enquiry</option>
+                            <option value="membership">Membership</option>
+                            <option value="fine">Fine / Return</option>
+                            <option value="digital">Digital Library</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <!-- Message -->
+                    <div class="form-group">
+                        <label for="contactMessage">Your Message *</label>
+                        <textarea
+                            id="contactMessage"
+                            placeholder="Write your message here..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="btn" style="width: 100%; padding: 12px;">
+                        Send Message
+                    </button>
+
+                    <!-- Success message (hidden by default) -->
+                    <div id="successMsg" class="success-msg"></div>
+
+                </form>
+            </div>
+
+            <!-- Right Side Info -->
+            <div class="contact-info-box">
+
+                <!-- Library Contact Info -->
+                <div class="info-card">
+                    <h3>&#128205; Library Address</h3>
+                    <p>
+                        <span class="icon">&#127968;</span>
+                        Central College Library, Main Campus, Sector 4, Lucknow, Uttar Pradesh - 226001
+                    </p>
+                    <p>
+                        <span class="icon">&#128222;</span>
+                        0522-2345678
+                    </p>
+                    <p>
+                        <span class="icon">&#128231;</span>
+                        library@centralcollege.edu.in
+                    </p>
+                    <p>
+                        <span class="icon">&#128336;</span>
+                        Mon–Fri: 8:00 AM to 6:00 PM
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="info-card">
+                    <h3>&#128279; Quick Links</h3>
+                    <p>
+                        <span class="icon">&#9658;</span>
+                        <a href="books.html" style="color: #e8a020; text-decoration: none;">Browse Books</a>
+                    </p>
+                    <p>
+                        <span class="icon">&#9658;</span>
+                        <a href="services.html" style="color: #e8a020; text-decoration: none;">View Services</a>
+                    </p>
+                    <p>
+                        <span class="icon">&#9658;</span>
+                        <a href="about.html" style="color: #e8a020; text-decoration: none;">About Library</a>
+                    </p>
+                    <p>
+                        <span class="icon">&#9658;</span>
+                        <a href="services.html#hours" style="color: #e8a020; text-decoration: none;">Library Timings</a>
+                    </p>
+                </div>
+
+                <!-- Student / Developer Card -->
+                <div class="student-card">
+                    <div class="student-avatar">S</div>
+                    <h3>Project Developed By</h3>
+                    <p class="student-name">Subham Singh</p>
+                    <p class="student-email">jirayathakur9535@gmail.com</p>
+                    <br>
+                    <p style="font-size: 12px; color: #b89060; font-family: Arial, sans-serif;">
+                        Library Management System &mdash; 2024<br>
+                        HTML &bull; CSS &bull; JavaScript
+                    </p>
+                </div>
+
+            </div>
+        </div><!-- end contact-wrapper -->
+
+        <!-- FAQ Section -->
+        <div class="about-section" style="margin-top: 36px;">
+            <h2>Frequently Asked Questions</h2>
+
+            <p style="margin-top: 10px;"><strong>Q: How many books can I issue at a time?</strong></p>
+            <p>A: Each registered member can issue a maximum of 3 books at one time.</p>
+
+            <p style="margin-top: 14px;"><strong>Q: What is the fine for late return?</strong></p>
+            <p>A: The fine for late return is Rs. 2 per day per book after the due date.</p>
+
+            <p style="margin-top: 14px;"><strong>Q: How can I get a library membership?</strong></p>
+            <p>A: You can apply for membership at the library front desk. Bring your college ID and two passport-size photographs. Membership is free for students.</p>
+
+            <p style="margin-top: 14px;"><strong>Q: Can I renew my book?</strong></p>
+            <p>A: Yes, books can be renewed once as long as no other member has placed a reservation on the same book.</p>
+
+            <p style="margin-top: 14px;"><strong>Q: Are there any study areas in the library?</strong></p>
+            <p>A: Yes, we have a quiet reading room available for all members. It is open during all library hours.</p>
+        </div>
+
+    </div><!-- end container -->
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Library Management System &nbsp;|&nbsp; Developed by <span>Subham Singh</span></p>
+        <p style="margin-top: 5px; font-size: 13px;">jirayathakur9535@gmail.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

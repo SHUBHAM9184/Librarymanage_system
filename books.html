@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books - Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== Navigation Bar ========== -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">&#128218; <span>Library</span> Management System</a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>Book Collection</h1>
+        <p>Browse our collection and issue books easily</p>
+    </div>
+
+    <!-- ========== Books Section ========== -->
+    <div class="container">
+
+        <!-- Search & Filter Bar -->
+        <div class="books-controls">
+            <input
+                type="text"
+                id="bookSearch"
+                placeholder="&#128269; Search by title or author..."
+            >
+            <select id="genreFilter">
+                <option value="">-- All Genres --</option>
+                <option value="fiction">Fiction</option>
+                <option value="science">Science</option>
+                <option value="history">History</option>
+                <option value="technology">Technology</option>
+                <option value="psychology">Psychology</option>
+                <option value="biography">Biography</option>
+                <option value="literature">Literature</option>
+            </select>
+        </div>
+
+        <!-- Books Grid -->
+        <div class="books-grid">
+
+            <!-- Book 1 -->
+            <div class="book-card">
+                <img
+                    src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=300"
+                    alt="The Alchemist"
+                >
+                <div class="book-info">
+                    <h3>The Alchemist</h3>
+                    <p class="author">Paulo Coelho</p>
+                    <span class="genre-tag">Fiction</span>
+                    <p class="status available">&#9679; Available</p>
+                    <button class="btn" onclick="openIssueModal('The Alchemist', 'Paulo Coelho')">Issue Book</button>
+                </div>
+            </div>
+
+            <!-- Book 2 -->
+            <div class="book-card">
+                <img
+                    src="https://images.unsplash.com/photo-1532012197267-da84d127e765?w=300"
+                    alt="A Brief History of Time"
+                >
+                <div class="book-info">
+                    <h3>A Brief History of Time</h3>
+                    <p class="author">Stephen Hawking</p>
+                    <span class="genre-tag">Science</span>
+                    <p class="status available">&#9679; Available</p>
+                    <button class="btn" onclick="openIssueModal('A Brief History of Time', 'Stephen Hawking')">Issue Book</button>
+                </div>
+            </div>
+
+            <!-- Book 3 -->
+            <div class="book-card">
+                <img
+                    src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=300"
+                    alt="To Kill a Mockingbird"
+                >
+                <div class="book-info">
+                    <h3>To Kill a Mockingbird</h3>
+                    <p class="author">Harper Lee</p>
+                    <span class="genre-tag">Literature</span>
+                    <p class="status issued">&#9679; Issued</p>
+                    <button class="btn" style="background:#aaa; cursor: not-allowed;" disabled>Not Available</button>
+                </div>
+            </div>
+
+            <!-- Book 4 -->
+            <div class="book-card">
+                <img
+                    src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=300"
+                    alt="Wings of Fire"
+                >
+                <div class="book-info">
+                    <h3>Wings of Fire</h3>
+                    <p class="author">A.P.J. Abdul Kalam</p>
+                    <span class="genre-tag">Biography</span>
+                    <p class="status available">&#9679; Available</p>
+                    <button class="btn" onclick="openIssueModal('Wings of Fire', 'A.P.J. Abdul Kalam')">Issue Book</button>
+                </div>
+            </div>
+
+            <!-- Book 5 -->
+            <div class="book-card">
+                <img
+                    src="https://images.unsplash.com/photo-1495640388908-05fa85288e61?w=300"
+                    alt="Sapiens"
+                >
+                <div class="book-info">
+                    <h3>Sapiens</h3>
+                    <p class="author">Yuval Noah Harari</p>
+                    <span class="genre-tag">History</span>
+                    <p class="status available">&#9679; Available</p>
+                    <button class="btn" onclick="openIssueModal('Sapiens', 'Yuval Noah Harari')">Issue Book</button>
+                </div>
+            </div>
+
+            <!-- Book 6 -->
+            <div class="book-card">
+                <img
+                    src="https://images.unsplash.com/photo-1589998059171-988d887df646?w=300"
+                    alt="Thinking Fast and Slow"
+                >
+                <div class="book-info">
+                    <h3>Thinking, Fast and Slow</h3>
+                    <p class="author">Daniel Kahneman</p>
+                    <span class="genre-tag">Psychology</span>
+                    <p class="status issued">&#9679; Issued</p>
+                    <button class="btn" style="background:#aaa; cursor: not-allowed;" disabled>Not Available</button>
+                </div>
+            </div>
+
+            <!-- Book 7 -->
+            <div class="book-card">
+                <img
+                    src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=300"
+                    alt="Clean Code"
+                >
+                <div class="book-info">
+                    <h3>Clean Code</h3>
+                    <p class="author">Robert C. Martin</p>
+                    <span class="genre-tag">Technology</span>
+                    <p class="status available">&#9679; Available</p>
+                    <button class="btn" onclick="openIssueModal('Clean Code', 'Robert C. Martin')">Issue Book</button>
+                </div>
+            </div>
+
+            <!-- Book 8 -->
+            <div class="book-card">
+                <img
+                    src="https://images.unsplash.com/photo-1461360228754-6e81c478b882?w=300"
+                    alt="The Great Gatsby"
+                >
+                <div class="book-info">
+                    <h3>The Great Gatsby</h3>
+                    <p class="author">F. Scott Fitzgerald</p>
+                    <span class="genre-tag">Literature</span>
+                    <p class="status available">&#9679; Available</p>
+                    <button class="btn" onclick="openIssueModal('The Great Gatsby', 'F. Scott Fitzgerald')">Issue Book</button>
+                </div>
+            </div>
+
+            <!-- Book 9 -->
+            <div class="book-card">
+                <img
+                    src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6?w=300"
+                    alt="Rich Dad Poor Dad"
+                >
+                <div class="book-info">
+                    <h3>Rich Dad Poor Dad</h3>
+                    <p class="author">Robert T. Kiyosaki</p>
+                    <span class="genre-tag">Biography</span>
+                    <p class="status available">&#9679; Available</p>
+                    <button class="btn" onclick="openIssueModal('Rich Dad Poor Dad', 'Robert T. Kiyosaki')">Issue Book</button>
+                </div>
+            </div>
+
+            <!-- Book 10 -->
+            <div class="book-card">
+                <img
+                    src="https://images.unsplash.com/photo-1476275466078-4cad320172cf?w=300"
+                    alt="1984"
+                >
+                <div class="book-info">
+                    <h3>1984</h3>
+                    <p class="author">George Orwell</p>
+                    <span class="genre-tag">Fiction</span>
+                    <p class="status available">&#9679; Available</p>
+                    <button class="btn" onclick="openIssueModal('1984', 'George Orwell')">Issue Book</button>
+                </div>
+            </div>
+
+            <!-- Book 11 -->
+            <div class="book-card">
+                <img
+                    src="https://images.unsplash.com/photo-1549122728-f519709caa9c?w=300"
+                    alt="Introduction to Algorithms"
+                >
+                <div class="book-info">
+                    <h3>Introduction to Algorithms</h3>
+                    <p class="author">Thomas H. Cormen</p>
+                    <span class="genre-tag">Technology</span>
+                    <p class="status issued">&#9679; Issued</p>
+                    <button class="btn" style="background:#aaa; cursor: not-allowed;" disabled>Not Available</button>
+                </div>
+            </div>
+
+            <!-- Book 12 -->
+            <div class="book-card">
+                <img
+                    src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=300"
+                    alt="The Power of Habit"
+                >
+                <div class="book-info">
+                    <h3>The Power of Habit</h3>
+                    <p class="author">Charles Duhigg</p>
+                    <span class="genre-tag">Psychology</span>
+                    <p class="status available">&#9679; Available</p>
+                    <button class="btn" onclick="openIssueModal('The Power of Habit', 'Charles Duhigg')">Issue Book</button>
+                </div>
+            </div>
+
+        </div><!-- end books-grid -->
+
+    </div><!-- end container -->
+
+    <!-- ========== Issue Book Modal ========== -->
+    <div class="modal-overlay" id="issueModal">
+        <div class="modal-box">
+            <button class="modal-close" onclick="closeIssueModal()">&times;</button>
+            <h3>&#128218; Issue Book</h3>
+
+            <!-- Book details display -->
+            <p style="font-family: Arial, sans-serif; font-size: 14px; color: #555; margin-bottom: 18px;">
+                <strong>Book:</strong> <span id="modalBookTitle"></span><br>
+                <strong>Author:</strong> <span id="modalBookAuthor"></span>
+            </p>
+
+            <!-- Issue form -->
+            <form id="issueForm">
+                <div>
+                    <label for="memberName">Member Name *</label>
+                    <input type="text" id="memberName" placeholder="Enter your full name" required>
+                </div>
+                <div>
+                    <label for="memberId">Member ID *</label>
+                    <input type="text" id="memberId" placeholder="Enter your library member ID" required>
+                </div>
+                <div>
+                    <label for="issueDate">Issue Date</label>
+                    <input type="date" id="issueDate" readonly>
+                </div>
+                <div>
+                    <label for="returnDate">Return Date (14 days)</label>
+                    <input type="date" id="returnDate" readonly>
+                </div>
+                <br>
+                <button type="submit" class="btn" style="width: 100%;">Confirm Issue</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Library Management System &nbsp;|&nbsp; Developed by <span>Subham Singh</span></p>
+        <p style="margin-top: 5px; font-size: 13px;">jirayathakur9535@gmail.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
